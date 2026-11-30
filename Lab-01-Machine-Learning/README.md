@@ -34,7 +34,7 @@ The Logistic Regression model achieved an accuracy of **82.83%** on the test dat
 
 The model was also evaluated using precision, recall, F1-score and a confusion matrix. Additionally, six new sentences were tested to observe how the model predicts unseen reviews.
 
-## Conclusion
+ Conclusion
 Through this practical, I gained a better understanding of text preprocessing, feature extraction and sentiment classification. I also learned how to train and evaluate a machine learning model using Python.
 
 Overall, this lab provided practical experience in applying basic NLP techniques to a real-world text classification problem.

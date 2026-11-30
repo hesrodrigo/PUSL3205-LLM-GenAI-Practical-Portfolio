@@ -23,5 +23,5 @@ LLMs were used as a product-development assistant to help generate ideas, refine
 
 The LLM was also considered as part of the proposed Eco Assistant, helping users understand their points and receive personalised recommendations.
 
-## Conclusion
+ Conclusion
 This practical helped us explore how LLMs can support creative problem-solving and product development. Through EcoReward, we proposed a way to encourage university students to reduce plastic consumption by combining a reward-based system with AI-powered assistance.

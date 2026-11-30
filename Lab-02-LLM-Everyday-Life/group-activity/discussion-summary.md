@@ -36,6 +36,6 @@ Our group selected EcoReward as our solution because it encourages students to r
 
 We also created a visual prototype to demonstrate how the system could work on a university campus.
 
-## 6. Reflection
+ 6. Reflection
 
 This activity helped us understand how LLMs can support problem-solving and product development. It also showed us how AI can be combined with simple systems to develop practical solutions to everyday problems.

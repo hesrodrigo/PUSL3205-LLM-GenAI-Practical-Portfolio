@@ -29,7 +29,7 @@ The model was trained using a training loop with an optimiser and cross-entropy 
 
 A separate practice notebook was also used to experiment with a smaller Transformer implementation and text generation.
 
- Experiments and Observations
+ ##Experiments and Observations
 
 Experiment 1 – Increasing the Number of Epochs
 

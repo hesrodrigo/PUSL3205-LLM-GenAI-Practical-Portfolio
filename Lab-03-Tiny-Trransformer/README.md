@@ -52,7 +52,7 @@ The loss decreased from approximately 3.0991 at the beginning of training to 0.0
 
 This experiment demonstrated how repeated training updates helped the model learn patterns in the training text and improve its ability to generate sequences.
 
-## Notebooks
+ Notebooks
 
 - `Lab_03_tiny_transformer.ipynb` – Main Tiny Transformer implementation and epoch experiment.
 - `lab_03_transformer_practice.ipynb` – Additional Transformer practice and 2,000-step text-generation experiment.

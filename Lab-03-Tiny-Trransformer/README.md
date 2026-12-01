@@ -1,4 +1,4 @@
-# Lab 03 – Building a Tiny Transformer
+## Lab 03 – Building a Tiny Transformer
 
  Overview
 

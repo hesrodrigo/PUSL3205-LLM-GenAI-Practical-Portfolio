@@ -34,7 +34,7 @@ The application was able to retrieve relevant information and provide answers wi
  Challenges and Learning Outcomes
 During this practical, I gained experience working with LangChain, vector databases, embeddings and local language models. I also learned how PDF documents are processed and used in a RAG pipeline.
 
-One challenge was understanding how document retrieval and answer generation work together. Testing with different documents helped me understand the importance of retrieving relevant context to produce reliable answers.
+One challenge was understanding how document retrieval and answer generation work together. Testing with different documents helped me understand the importance of retrieving relevant context to produce reliable answers. (Attempts are shown in the screenshots)
 
 ## How to Run the Application
 

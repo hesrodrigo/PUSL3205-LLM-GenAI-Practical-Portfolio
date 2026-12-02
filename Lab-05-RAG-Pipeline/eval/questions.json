@@ -1,0 +1,153 @@
+
+[
+  {
+    "id": "q01",
+    "question": "How many credits is the SE305.6 Internship module worth?",
+    "gold_pages": [7, 10, 13, 16],
+    "keywords": [["6", "six"]]
+  },
+  {
+    "id": "q02",
+    "question": "Which degree programme includes the IS405.6 MIS Special Award Project?",
+    "gold_pages": [8],
+    "keywords": [["Management Information Systems"]]
+  },
+  {
+    "id": "q03",
+    "question": "How many credits is the MIS Special Award Project worth?",
+    "gold_pages": [8],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q04",
+    "question": "How many credits does the SE401.6 SE Honours Award Project carry?",
+    "gold_pages": [11],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q05",
+    "question": "What is the name and module code of the 6-credit award project in the Software Engineering degree?",
+    "gold_pages": [11],
+    "keywords": [["SE401"], ["SE Honours Award Project"]]
+  },
+  {
+    "id": "q06",
+    "question": "What is the credit value of the CS401.6 CS Honours Award Project?",
+    "gold_pages": [14],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q07",
+    "question": "How many credits does the CN401.6 CN Honours Award Project carry?",
+    "gold_pages": [17],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q08",
+    "question": "Which degree programme includes the MM 1001 Concept Development module?",
+    "gold_pages": [18, 19],
+    "keywords": [["Multimedia"]]
+  },
+  {
+    "id": "q09",
+    "question": "How many credits is MM 1001 Concept Development worth?",
+    "gold_pages": [19],
+    "keywords": [["3","three"]]
+  },
+  {
+    "id": "q10",
+    "question": "In the Software Engineering Year 3 programme table, is CS304.3 Advanced Database Management Systems classified as a Core or Elective module?",
+    "gold_pages": [10],
+    "keywords": [["Elective"]]
+  },
+  {
+    "id": "q11",
+    "question": "What is the module code for Operating Systems in the computing degree programmes?",
+    "gold_pages": [10, 13, 16],
+    "keywords": [["CS201"]]
+  },
+  {
+    "id": "q12",
+    "question": "How many UGC and Ministry of Higher Education approved computing degrees are listed in the handbook?",
+    "gold_pages": [5],
+    "keywords": [["5", "five"]]
+  },
+  {
+    "id": "q13",
+    "question": "Which Faculty of Computing degree is offered as a three-year programme?",
+    "gold_pages": [18],
+    "keywords": [["Multimedia"]]
+  },
+  {
+    "id": "q14",
+    "question": "How long is the BSc in Multimedia degree programme?",
+    "gold_pages": [18],
+    "keywords": [["3 years", "three years"]]
+  },
+  {
+    "id": "q15",
+    "question": "Which degree programme combines computing and business disciplines?",
+    "gold_pages": [6],
+    "keywords": [["Management Information Systems"]]
+  },
+  {
+    "id": "q16",
+    "question": "What email address is provided for contacting the Faculty of Computing?",
+    "gold_pages": [1],
+    "keywords": [["soc@nsbm.lk"]]
+  },
+  {
+    "id": "q17",
+    "question": "Which university offers the computing awards described in this handbook?",
+    "gold_pages": [1, 2],
+    "keywords": [["NSBM"]]
+  },
+  {
+    "id": "q18",
+    "question": "How many credits does the MM 1030 Multimedia Internship module carry?",
+    "gold_pages": [19],
+    "keywords": [["4", "four"]]
+  },
+  {
+    "id": "q19",
+    "question": "What is the credit value of the MM 1033 Final Project module?",
+    "gold_pages": [19],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q20",
+    "question": "What is the module code for the MIS Special Award Project?",
+    "gold_pages": [8],
+    "keywords": [["IS405"]]
+  },
+  {
+    "id": "q21",
+    "question": "How many credits does the Software Engineering Year 3 Internship module carry?",
+    "gold_pages": [10],
+    "keywords": [["6","six"]]
+  },
+  {
+    "id": "q22",
+    "question": "Which degree programme includes a mandatory 90-day industry internship in the third year?",
+    "gold_pages": [18],
+    "keywords": [["Multimedia"]]
+  },
+  {
+    "id": "q23",
+    "question": "How many credits is MM 1002 World of Multimedia worth?",
+    "gold_pages": [19],
+    "keywords": [["2","two"]]
+  },
+  {
+    "id": "q24",
+    "question": "What is the official title of the handbook?",
+    "gold_pages": [1],
+    "keywords": [["UGC Computing Awards Handbook", "Computing Awards Handbook"]]
+  },
+  {
+    "id": "q25",
+    "question": "Which faculty is responsible for publishing this computing awards handbook?",
+    "gold_pages": [1, 2],
+    "keywords": [["Faculty of Computing"]]
+  }
+]
